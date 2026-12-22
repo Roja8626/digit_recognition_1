@@ -39,7 +39,7 @@ The main objective of this project is to recognize handwritten numerical digits 
 
 Step 1: Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Roja8626/digit_recognition_1.git
 
 Step 2: Open the project folder
 
