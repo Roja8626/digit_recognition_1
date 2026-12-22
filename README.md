@@ -55,6 +55,7 @@ py project.py
 
 📊 Output
 
+output.png
 The system displays handwritten digit images along with their actual and predicted values.
 
 🔮 Future Enhancement
